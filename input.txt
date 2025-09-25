@@ -1,0 +1,14 @@
+openlink Feature:
+Go to the "https://magento.softwaretestingboard.com/" site.
+Validate the homepage loads successfully with "Home page".
+
+validate_user Feature:
+If your a existing user
+It should have "Sign In" or "Create an Account"
+Click on the "Sign In" link
+It should be redirected to "Customer Login" page
+else new registration
+It should have "Create an Account" link
+Click on the "Create an Account" link
+It should be redirected to "Create New Customer Account" page
+
